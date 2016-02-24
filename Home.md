@@ -8,4 +8,4 @@ Welcome to the filmograph wiki!
 
 1. Make sure you have Python 2.7 installed.
 2. Run `pip install -r requirements.txt`.
-3. Install PostgreSQL.
+3. [Install PostgreSQL](http://www.postgresql.org/download/).
