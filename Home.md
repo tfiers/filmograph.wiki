@@ -6,6 +6,6 @@ Welcome to the filmograph wiki!
 
 ## Setting up a machine for this app ##
 
-1. Make sure you have Python 2.7 and pip installed.
+1. Make sure you have Python 2.7 installed.
 2. Run `pip install -r requirements.txt`.
 3. Install PostgreSQL.
