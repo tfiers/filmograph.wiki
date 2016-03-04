@@ -13,3 +13,7 @@ Welcome to the screenkin wiki!
 3. [Install PostgreSQL](http://www.postgresql.org/download/).
 4. In `secrets/`, copy and rename `dummy_secrets.json` to `secrets.json` and fill in the values.
 5. Run `python webapp.py` to start an (insecure) test server.
+
+## Testing ##
+
+Run `py.test`.
