@@ -1,4 +1,4 @@
-Welcome to the filmograph wiki!
+Welcome to the screenkin wiki!
 
 ## Links ##
 
