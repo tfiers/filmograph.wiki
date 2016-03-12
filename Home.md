@@ -11,7 +11,7 @@ Welcome to the Filmograph wiki.
 1. Make sure you have Python 2.7 installed.
 2. Run `pip install -r requirements.txt`.
 3. (Soon: [Install PostgreSQL](http://www.postgresql.org/download/)).
-4. In `secrets/`, copy and rename `dummy_secrets.json` to `secrets.json` and fill in the values.
+4. Rename `secrets/dummy_secrets.json` to `secrets/secrets.json` and fill in the values.
 5. Run `python webapp.py` to start an (insecure) test server.
 
 ## Testing ##
