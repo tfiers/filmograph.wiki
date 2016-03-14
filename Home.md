@@ -1,4 +1,4 @@
-Welcome to the Filmograph wiki.
+Welcome to the Filmograph wiki!
 
 ## Links ##
 
