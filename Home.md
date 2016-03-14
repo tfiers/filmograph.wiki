@@ -12,7 +12,7 @@ Welcome to the Filmograph wiki.
 2. Run `pip install -r requirements.txt`.
 3. (Soon: [Install PostgreSQL](http://www.postgresql.org/download/)).
 4. In the `secrets` directory, rename `dummy_secrets.json` to `secrets.json` and fill in the values.
-5. Run `python webapp.py` to start a test server.
+5. Run `python webapp.py` to start a local development server.
 
 ## Testing ##
 
