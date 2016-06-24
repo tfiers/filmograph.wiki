@@ -10,11 +10,11 @@ Welcome to the Filmograph wiki!
 
 To setup a new machine:
 
-1. Make sure you have Python 2.7 installed.
-2. Run `pip install -r requirements.txt`.
-3. (Soon: [Install PostgreSQL](http://www.postgresql.org/download/)).
-4. In the `secrets` directory, rename `dummy_secrets.json` to `secrets.json` and fill in the values.
-5. Run `python webapp.py` to start a local development server.
+1. Download the source code.
+2. In the `settings` directory, rename `dummy_secrets.json` to `secrets.json` and fill in the values.  
+   Set the `POSTGRES_PASSWORD` environment variable.
+3. [Get Docker](https://www.docker.com/products/overview).
+4. Run `docker-compose up -d`
 
 
 ## Testing ##
