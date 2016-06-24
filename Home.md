@@ -12,9 +12,9 @@ To setup a new machine:
 
 1. Download the source code.
 2. In the `settings` directory, rename `dummy_secrets.json` to `secrets.json` and fill in the values.  
-   Set the `POSTGRES_PASSWORD` environment variable.
-3. [Get Docker](https://www.docker.com/products/overview).
-4. Run `docker-compose up -d`
+   Also set the `POSTGRES_PASSWORD` environment variable.
+4. [Get Docker](https://www.docker.com/products/overview).
+5. In the project root directory, run `docker-compose up -d`.
 
 
 ## Testing ##
