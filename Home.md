@@ -11,7 +11,7 @@ Welcome to the Filmograph wiki!
 To setup a new machine:
 
 1. [Get Docker](https://www.docker.com/products/overview).
-2. Set the environment variables found in `docker-compose.yml`.
+2. Define the environment variables listed in `docker-compose.yml`.
 3. Run `docker-compose up -d`.
 
 
