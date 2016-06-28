@@ -11,8 +11,7 @@ Welcome to the Filmograph wiki!
 To setup a new machine:
 
 1. [Get Docker](https://www.docker.com/products/overview).
-2. In the `settings` directory, rename `dummy_secrets.json` to `secrets.json` and fill in the values.  
-   Also set the `POSTGRES_PASSWORD` environment variable.
+2. Set the environment variables found in `docker-compose.yml`.
 3. Run `docker-compose up -d`.
 
 
